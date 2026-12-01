@@ -11,7 +11,6 @@ import MusicToggle from "./components/MusicToggle";
 const Countdown = lazy(() => import("./components/Countdown"));
 const EventDetails = lazy(() => import("./components/EventDetails"));
 const Timeline = lazy(() => import("./components/Timeline"));
-const Rsvp = lazy(() => import("./components/Rsvp"));
 const Footer = lazy(() => import("./components/Footer"));
 
 export default function App() {
@@ -66,7 +65,6 @@ export default function App() {
             <Countdown />
             <EventDetails />
             <Timeline />
-            <Rsvp />
           </Suspense>
         )}
       </main>

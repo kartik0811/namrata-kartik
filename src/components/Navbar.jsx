@@ -9,7 +9,6 @@ const links = [
   { label: "Countdown", href: "#countdown" },
   { label: "Details", href: "#details" },
   { label: "Timeline", href: "#timeline" },
-  { label: "RSVP", href: "#rsvp" },
 ];
 
 export default function Navbar() {
